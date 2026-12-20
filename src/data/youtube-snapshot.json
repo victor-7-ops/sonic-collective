@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "initialized": true,
   "channelId": "UCCxO94rfXnMpYf7DH_sd6Bw",
-  "contentHash": "45b7ad95db1e522d4f6a4c64e8ded124eba2dd74dfaa4fa3d75599f641ceaa6e",
-  "validatedAt": "2026-12-20T13:33:57.096Z",
-  "expiresAt": "2027-01-19T13:33:57.096Z",
+  "contentHash": "bcebbcce74795086890e21abfc59154c7ad687ad5afc2cdd5154f68fd232b88c",
+  "validatedAt": "2026-12-20T18:38:21.956Z",
+  "expiresAt": "2027-01-19T18:38:21.956Z",
   "videos": [
     {
       "youtubeId": "0GtqbE7pS14",
@@ -473,6 +473,16 @@
       "thumbnailUrl": "https://i.ytimg.com/vi/JHUlD_BYuBc/maxresdefault.jpg",
       "publishedAt": "2025-12-25T06:38:46Z",
       "durationSeconds": 27,
+      "seriesId": null,
+      "embeddable": true
+    },
+    {
+      "youtubeId": "JmkiFLEjbkI",
+      "channelId": "UCCxO94rfXnMpYf7DH_sd6Bw",
+      "title": "Guilty Crown OP 1 – My Dearest | That Guitar Solo Still Hurts 💔",
+      "thumbnailUrl": "https://i.ytimg.com/vi/JmkiFLEjbkI/maxresdefault.jpg",
+      "publishedAt": "2026-12-20T13:38:02Z",
+      "durationSeconds": 60,
       "seriesId": null,
       "embeddable": true
     },
