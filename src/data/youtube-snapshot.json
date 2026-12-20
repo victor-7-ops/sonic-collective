@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "initialized": true,
   "channelId": "UCCxO94rfXnMpYf7DH_sd6Bw",
-  "contentHash": "6ffcaca9d63cc8a60721366ff639bf32c0ed074b6992b7db04f2c4bf73afb974",
-  "validatedAt": "2026-12-20T06:38:33.279Z",
-  "expiresAt": "2027-01-19T06:38:33.279Z",
+  "contentHash": "45b7ad95db1e522d4f6a4c64e8ded124eba2dd74dfaa4fa3d75599f641ceaa6e",
+  "validatedAt": "2026-12-20T13:33:57.096Z",
+  "expiresAt": "2027-01-19T13:33:57.096Z",
   "videos": [
     {
       "youtubeId": "0GtqbE7pS14",
@@ -163,6 +163,16 @@
       "thumbnailUrl": "https://i.ytimg.com/vi/8RzuwEk1fj0/maxresdefault.jpg",
       "publishedAt": "2025-01-11T02:19:27Z",
       "durationSeconds": 314,
+      "seriesId": null,
+      "embeddable": true
+    },
+    {
+      "youtubeId": "8ShrwIQYRYg",
+      "channelId": "UCCxO94rfXnMpYf7DH_sd6Bw",
+      "title": "Supercell – My Dearest | Guilty Crown OP 1 (Cover by Renarin)",
+      "thumbnailUrl": "https://i.ytimg.com/vi/8ShrwIQYRYg/maxresdefault.jpg",
+      "publishedAt": "2026-12-20T12:00:07Z",
+      "durationSeconds": 346,
       "seriesId": null,
       "embeddable": true
     },
@@ -413,16 +423,6 @@
       "thumbnailUrl": "https://i.ytimg.com/vi/hwreKBw4hiM/maxresdefault.jpg",
       "publishedAt": "2025-04-12T10:56:36Z",
       "durationSeconds": 325,
-      "seriesId": null,
-      "embeddable": true
-    },
-    {
-      "youtubeId": "I_bCAMiqDwU",
-      "channelId": "UCCxO94rfXnMpYf7DH_sd6Bw",
-      "title": "supercell – My Dearest | Guilty Crown OP 1 (Cover by Renarin)",
-      "thumbnailUrl": "https://i.ytimg.com/vi/I_bCAMiqDwU/maxresdefault.jpg",
-      "publishedAt": "2026-12-20T01:32:14Z",
-      "durationSeconds": 35,
       "seriesId": null,
       "embeddable": true
     },
