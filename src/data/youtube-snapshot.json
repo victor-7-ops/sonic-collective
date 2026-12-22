@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "initialized": true,
   "channelId": "UCCxO94rfXnMpYf7DH_sd6Bw",
-  "contentHash": "bcebbcce74795086890e21abfc59154c7ad687ad5afc2cdd5154f68fd232b88c",
-  "validatedAt": "2026-12-20T18:38:21.956Z",
-  "expiresAt": "2027-01-19T18:38:21.956Z",
+  "contentHash": "9abc16013e21763d6f1db1788b3f87b5ba476d0946d6546f70356410997a6290",
+  "validatedAt": "2026-12-22T01:38:57.896Z",
+  "expiresAt": "2027-01-21T01:38:57.896Z",
   "videos": [
     {
       "youtubeId": "0GtqbE7pS14",
@@ -763,6 +763,16 @@
       "thumbnailUrl": "https://i.ytimg.com/vi/T07A7oqmI_M/maxresdefault.jpg",
       "publishedAt": "2026-01-24T12:00:00Z",
       "durationSeconds": 36,
+      "seriesId": null,
+      "embeddable": true
+    },
+    {
+      "youtubeId": "uwW2829hMvQ",
+      "channelId": "UCCxO94rfXnMpYf7DH_sd6Bw",
+      "title": "Guilty Crown OP 1 – My Dearest | 15 Years Later, This Still Hurts",
+      "thumbnailUrl": "https://i.ytimg.com/vi/uwW2829hMvQ/maxresdefault.jpg",
+      "publishedAt": "2026-12-21T23:35:51Z",
+      "durationSeconds": 46,
       "seriesId": null,
       "embeddable": true
     },
