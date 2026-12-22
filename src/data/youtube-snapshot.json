@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "initialized": true,
   "channelId": "UCCxO94rfXnMpYf7DH_sd6Bw",
-  "contentHash": "9abc16013e21763d6f1db1788b3f87b5ba476d0946d6546f70356410997a6290",
-  "validatedAt": "2026-12-22T01:38:57.896Z",
-  "expiresAt": "2027-01-21T01:38:57.896Z",
+  "contentHash": "ee19a43522e0882a2734e2da415b81b1157c28150538e34d28d96c774fef9a8b",
+  "validatedAt": "2026-12-22T16:58:52.514Z",
+  "expiresAt": "2027-01-21T16:58:52.514Z",
   "videos": [
     {
       "youtubeId": "0GtqbE7pS14",
@@ -879,7 +879,7 @@
     {
       "youtubeId": "ZpCurUqB7dE",
       "channelId": "UCCxO94rfXnMpYf7DH_sd6Bw",
-      "title": "Franzel - Ikaw Nalang Ka Bi (Live at Sonic Collective) #vispop #newmusic #opm #sonata #risingartist",
+      "title": "Franzel - Ako Nalang Ka Bi (Live at Sonic Collective) #vispop #newmusic #opm #sonata #risingartist",
       "thumbnailUrl": "https://i.ytimg.com/vi/ZpCurUqB7dE/maxresdefault.jpg",
       "publishedAt": "2026-08-17T06:11:29Z",
       "durationSeconds": 46,
